@@ -1,0 +1,15 @@
+# Build output
+/build/
+/dist/
+*.class
+*.war
+
+# Machine-specific NetBeans settings (local paths, server instance)
+/nbproject/private/
+*~
+
+# Local tools and OS files
+/.claude/
+.DS_Store
+Thumbs.db
+*.log
