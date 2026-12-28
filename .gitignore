@@ -9,7 +9,6 @@
 *~
 
 # Local tools and OS files
-/.claude/
 .DS_Store
 Thumbs.db
 *.log
